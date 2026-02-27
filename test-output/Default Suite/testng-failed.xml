@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Swag_Labs_2(failed)">
+    <classes>
+      <class name="SwagLabs.CheckOutPage.C_ProblemUser">
+        <methods>
+          <include name="emptyFirstNameShowsError"/>
+          <include name="emptyPostalCodeShowsError"/>
+          <include name="itemPriceShowsError"/>
+          <include name="ch_CountItems"/>
+          <include name="setup"/>
+          <include name="spacesInFieldShowsError"/>
+          <include name="cancelButtonShowsError"/>
+          <include name="tearDown"/>
+          <include name="itemNameShowsError"/>
+          <include name="ch_SuccessMsg"/>
+        </methods>
+      </class> <!-- SwagLabs.CheckOutPage.C_ProblemUser -->
+    </classes>
+  </test> <!-- Swag_Labs_2(failed) -->
+</suite> <!-- Failed suite [Default Suite] -->
